@@ -1,0 +1,7 @@
+{
+  "name": "com.bxthub.bxtauth",
+  "version": "1.2.0",
+  "displayName": "BXTAuth Unity SDK",
+  "description": "BXTAuth Unity authentication library with Cloudflare DNS (1.1.1.1 / 1.0.0.1)",
+  "unity": "2020.3"
+}

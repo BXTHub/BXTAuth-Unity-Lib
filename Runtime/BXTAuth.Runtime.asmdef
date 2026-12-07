@@ -1,0 +1,5 @@
+{
+  "name": "BXTAuth.Runtime",
+  "rootNamespace": "BXTAuth",
+  "autoReferenced": true
+}
